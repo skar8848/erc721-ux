@@ -1,0 +1,21 @@
+:root { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: #1a1a1a; }
+body { margin: 0; background: #fafafa; }
+.app { max-width: 900px; margin: auto; padding: 16px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; border-bottom: 1px solid #ddd; padding-bottom: 12px; }
+nav a { margin-right: 12px; text-decoration: none; color: #b26a00; }
+nav a.active { font-weight: bold; }
+.wallet { display: flex; gap: 8px; align-items: center; }
+button { padding: 8px 14px; border-radius: 6px; border: 1px solid #b26a00; background: white; color: #b26a00; cursor: pointer; }
+button:hover { background: #fff7e0; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+.pill { background: #eee; padding: 4px 10px; border-radius: 999px; font-size: .9em; }
+table { border-collapse: collapse; margin: 12px 0; }
+td { border: 1px solid #ddd; padding: 6px 12px; }
+.gallery { display: flex; flex-wrap: wrap; gap: 12px; }
+.card { text-decoration: none; color: inherit; border: 1px solid #ddd; padding: 8px; border-radius: 8px; text-align: center; }
+.placeholder { width: 200px; height: 200px; display: flex; align-items: center; justify-content: center; background: #eee; }
+.pending { color: #b58900; }
+.error { color: #c0392b; }
+.success { color: #27ae60; }
+.error-page { background: #fdecea; padding: 20px; border-radius: 8px; }
+img { border-radius: 8px; }
